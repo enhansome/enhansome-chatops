@@ -199,7 +199,7 @@
                 "open_issues": 45,
                 "owner": "howdyai",
                 "repo": "botkit",
-                "stars": 11578,
+                "stars": 11579,
                 "topics": [
                   "bot",
                   "bot-application",
@@ -241,7 +241,7 @@
                 "open_issues": 15,
                 "owner": "jgorset",
                 "repo": "facebook-messenger",
-                "stars": 967,
+                "stars": 966,
                 "topics": [
                   "bot",
                   "facebook",
@@ -1157,7 +1157,7 @@
                 "open_issues": 45,
                 "owner": "howdyai",
                 "repo": "botkit",
-                "stars": 11578,
+                "stars": 11579,
                 "topics": [
                   "bot",
                   "bot-application",
@@ -1553,7 +1553,7 @@
                 "open_issues": 0,
                 "owner": "atipugin",
                 "repo": "telegram-bot-ruby",
-                "stars": 1427,
+                "stars": 1426,
                 "topics": [
                   "ruby",
                   "telegram",
@@ -1625,7 +1625,7 @@
                 "open_issues": 0,
                 "owner": "hangyas",
                 "repo": "telegram_bot",
-                "stars": 74,
+                "stars": 73,
                 "topics": [
                   "bot",
                   "crystal",
@@ -1757,7 +1757,7 @@
                 "open_issues": 45,
                 "owner": "howdyai",
                 "repo": "botkit",
-                "stars": 11578,
+                "stars": 11579,
                 "topics": [
                   "bot",
                   "bot-application",
@@ -2187,7 +2187,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:04:32.129Z",
+    "last_updated": "2026-12-02T21:33:14.726Z",
     "original_repository_info": {
       "archived": false,
       "description": ":robot: A collection of awesome things about ChatOps – managing operations through a chat",

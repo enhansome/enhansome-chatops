@@ -139,7 +139,7 @@ These open source projects will help you to build a bot to automate your company
 ### Facebook Messenger
 
 * [Botkit](https://github.com/howdyai/botkit) ⚠️ Archived (JavaScript, Node.js)
-* [FacebookMessenger](https://github.com/hyperoslo/facebook-messenger) ⭐ 967 | 🐛 15 | 🌐 Ruby | 📅 2026-11-15 (Ruby)
+* [FacebookMessenger](https://github.com/hyperoslo/facebook-messenger) ⭐ 966 | 🐛 15 | 🌐 Ruby | 📅 2026-11-15 (Ruby)
 * [Hubot](https://hubot.github.com/) + [adapter](https://github.com/ClaudeBot/hubot-messenger-bot) ⭐ 40 | 🐛 1 | 🌐 CoffeeScript | 📅 2018-02-25 (CoffeeScript, Node.js)
 * [Opsdroid](https://opsdroid.github.io/) + [connector](https://github.com/opsdroid/connector-facebook) ⚠️ Archived (Python)
 * [Lita](https://www.lita.io/) + [adapter](https://github.com/ASoftCo/lita-facebook) (Ruby)
@@ -266,10 +266,10 @@ These open source projects will help you to build a bot to automate your company
 
 ### Telegram
 
-* [Telegram-bot-ruby](https://github.com/atipugin/telegram-bot-ruby) ⭐ 1,427 | 🐛 0 | 🌐 HTML | 📅 2026-11-22 (Ruby)
+* [Telegram-bot-ruby](https://github.com/atipugin/telegram-bot-ruby) ⭐ 1,426 | 🐛 0 | 🌐 HTML | 📅 2026-11-22 (Ruby)
 * [TelegramBot](https://github.com/eljojo/telegram_bot) ⚠️ Archived (Ruby)
 * [Hubot](https://hubot.github.com/) + [adapter](https://github.com/lukefx/hubot-telegram) ⭐ 160 | 🐛 24 | 🌐 JavaScript | 📅 2023-01-06 (CoffeeScript, Node.js)
-* [TelegramBot](https://github.com/hangyas/TelegramBot) ⭐ 74 | 🐛 0 | 🌐 Crystal | 📅 2020-04-14 (Crystal)
+* [TelegramBot](https://github.com/hangyas/TelegramBot) ⭐ 73 | 🐛 0 | 🌐 Crystal | 📅 2020-04-14 (Crystal)
 * [Lita](https://www.lita.io/) + [adapter](https://github.com/wonderbread/lita-telegram) ⭐ 13 | 🐛 2 | 🌐 Ruby | 📅 2016-03-08 (Ruby)
 * [Opsdroid](https://opsdroid.github.io/) + [connector](https://github.com/opsdroid/connector-telegram) ⚠️ Archived (Python)
 * [Errbot](http://errbot.io/) (Python)
@@ -336,4 +336,4 @@ These open source projects will help you to build a bot to automate your company
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
